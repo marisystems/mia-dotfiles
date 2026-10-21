@@ -6,6 +6,9 @@ These dotfiles are meant to be used with an arch
 linux based distro, but probs work in other distros 
 (at the time of writing I'm using CachyOS with KDE Plasma)
 
+## Preview
+![](./preview.png)
+
 ## Components
 - WM : **Hyprland / KDE**
 - Display Manager: **SDDM**
