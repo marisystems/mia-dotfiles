@@ -72,6 +72,12 @@
 
     ~/.env.sh: files/.env.sh
 
+    ~/.config/environment.d:
+      path: files/environment.d/*
+      glob: true
+      force: true
+      create: true
+
 
 #- create:
     #- ~/test

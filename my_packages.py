@@ -34,6 +34,11 @@ packages = [
     'fd'
 ]
 
+music = [
+        'renoise',
+        'helvum'
+]
+
 niri = [
     'niri',
     'wdisplays',
