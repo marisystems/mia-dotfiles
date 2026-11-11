@@ -182,6 +182,8 @@ layout {
 
 // -- Startup --
 spawn-at-startup "noctalia"
+// Polkit agent
+spawn-at-startup "/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1"
 // To run a shell command (with variables, pipes, etc.), use spawn-sh-at-startup:
 // spawn-sh-at-startup "qs -c ~/source/qs/MyAwesomeShell"
 
@@ -215,6 +217,12 @@ window-rule {
     match app-id=r#"org\.kde\.ark"#
     open-floating true
     //baba-is-float true <- coolest thing ever
+}
+
+window-rule {
+    match app-id=r#"mpv"#
+    match app-id=r#"mpv"#
+    open-floating true
 }
 
 // Example: block out two password managers from screen capture.

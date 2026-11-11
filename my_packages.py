@@ -31,12 +31,22 @@ packages = [
     'git',
     'ripgrep',
     'fzf',
-    'fd'
+    'fd',
+    'docker'
+    'picard'
+]
+
+dev = [
+    'rustup',
+    'fnm',
+    'just'
 ]
 
 music = [
-        'renoise',
-        'helvum'
+    'renoise',
+    'helvum',
+    'vcvrack',
+    'cable'
 ]
 
 niri = [

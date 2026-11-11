@@ -1,5 +1,6 @@
 # Better ls
 source ~/.env.sh
+
 alias ls='eza --icons --group-directories-first -1'
 
 # Abbrs
