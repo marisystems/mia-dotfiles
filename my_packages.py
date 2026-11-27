@@ -34,6 +34,8 @@ packages = [
     'fd',
     'docker'
     'picard'
+    'docker'
+    'docker-compose'
 ]
 
 dev = [

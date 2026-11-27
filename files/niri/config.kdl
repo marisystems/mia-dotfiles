@@ -531,3 +531,5 @@ environment {
     XDG_CURRENT_DESKTOP "dolphin"
     QT_STYLE_OVERRIDE "kvantum"
 }
+
+
