@@ -1,0 +1,2 @@
+- link:
+    /etc/systemd/system/home-miavarium-Windows.mount: files/systemd/home-miavarium-Windows.mount

@@ -2,6 +2,9 @@
     link:
       relink: true
 
+- shell:
+    - sudo ./install-dot-sudo
+
 - link:
     ~/:
       glob: true

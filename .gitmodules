@@ -8,3 +8,6 @@
 [submodule "modules/tpm"]
 	path = modules/tpm
 	url = https://github.com/tmux-plugins/tpm
+[submodule "modules/dotbot-sudo"]
+	path = modules/dotbot-sudo
+	url = https://github.com/DrDynamic/dotbot-sudo.git

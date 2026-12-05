@@ -1,0 +1,11 @@
+[Unit]
+Description=Mount windows drive
+
+[Mount]
+What=46F25ADFF25AD333
+Where=/home/miavarium/Windows/
+Type=ntfs
+Options=rw,nofail,uid=1000,gid=1000,umask=022
+
+[Install]
+WantedBy=multi-user.target
